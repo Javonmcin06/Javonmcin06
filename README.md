@@ -32,7 +32,7 @@ I build hands-on home labs to practice the work done in Help Desk, IT Support an
 | **[Windows Server Active Directory Home Lab](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)** | Built a small-business domain from scratch with AD DS, DNS, DHCP, Group Policy and a permission-controlled file share. Joined a Windows 11 client and worked a disabled-account Help Desk ticket. | Windows Server 2025, Windows 11, VMware |
 | **[osTicket: Prerequisites and Installation](OSTICKET_LINK)** | Deployed the osTicket help desk ticketing system and set up its prerequisites. | osTicket, IIS, MySQL, Azure |
 | **[On-Premises Active Directory in Azure VMs](AZURE_LINK)** | Set up a domain controller and client in Azure and managed users and domain sign-ins. | Microsoft Azure, Active Directory |
-| **[Microsoft 365 Enduser Support Home Lab](https://github.com/Javonmcin06/Microsft-365-Enduser-support-Homelab)** | Practice the Outlook and Microsoft Teams tasks that Help Desk and IT Support staff are asked about every day | Microsoft Teams, Outlook |
+| **[Microsoft 365 Enduser Support Home Lab](https://github.com/Javonmcin06/Microsft-365-Enduser-support-Homelab)** | Practice Outlook and Microsoft Teams tasks that Help Desk and IT Support staff are asked about every day | Microsoft Teams, Outlook |
 
 ---
 
