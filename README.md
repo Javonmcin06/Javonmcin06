@@ -1,6 +1,6 @@
 <h1>Hi, I'm Javon an <a href="https://linkedin.com/in/javon-m-148206292">IT Professional</a>☺</h1>
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+<h2>👨‍💻 Information Technology Projects/Homelabs:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket: Prerequisites and Installation](https://github.com/Javonmcin06/osticket-prereqs)
