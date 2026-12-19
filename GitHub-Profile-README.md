@@ -40,8 +40,8 @@ I build hands-on home labs to practice the work done in Help Desk, IT Support an
 | | Status |
 |---|---|
 | 🎓 A.A.S. Computer Networking Hardware, Cuyahoga Community College | ✅ Completed |
-| 🌐 Cisco CCNA |  🗓️ Planned|
 | 🔐 CompTIA Security+ | 📖 In Progress |
+| 🌐 Cisco CCNA |  🗓️ Planned|
 
 ---
 
