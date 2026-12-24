@@ -16,7 +16,7 @@ I build hands-on home labs to practice the work done in Help Desk, IT Support an
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-2E7D32?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![VMware](https://www.vmware.com/info/workstation-pro/evaluation)
+![VMware]((https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white))
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![osTicket](https://img.shields.io/badge/osTicket-Help%20Desk-F7931E?style=for-the-badge)
