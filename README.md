@@ -12,14 +12,14 @@ I build hands-on home labs to practice the work done in Help Desk, IT Support an
 
 ## 🛠️ Skills & Tools
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge)
+[![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
 [![Active Directory](https://img.shields.io/badge/Active%20Directory-4B7F3A?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
-![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=for-the-badge)
+[![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge)
+[![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-![osTicket](https://img.shields.io/badge/osTicket-Help%20Desk-E8973A?style=for-the-badge)
+[![osTicket](https://img.shields.io/badge/osTicket-Help%20Desk-E8973A?style=for-the-badge)](https://github.com/Javonmcin06/osticket-prereqs)
 
 **Core areas:** Active Directory (users, groups, OUs) · Group Policy · DNS & DHCP · TCP/IP & subnetting · File shares & NTFS permissions · Virtualization · Ticketing & troubleshooting
 
