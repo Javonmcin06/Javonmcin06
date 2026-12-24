@@ -2,7 +2,7 @@
 
 **IT Support & Help Desk | Networking | Active Directory**
 
-I build hands-on home labs to practice the work done in Help Desk, IT Support and Junior network technician roles. I have an Associate of Applied Science in Computer Networking Hardware from Cuyahoga Community College and have served in the military since 2019. I'm based in the Cleveland, Ohio area. Still in the process of adding my labs on here.
+I build hands-on home labs to practice the work done in Help Desk, IT Support and Junior network technician roles. I have an Associate of Applied Science in Computer Networking Hardware from Cuyahoga Community College and have served in the military since 2019. I'm based in the Cleveland, Ohio area. Still in the process of adding my projects/ labs on here.
 
 - 🎯 **Looking for:** Help Desk, IT Support, Network tech and Field Service / IT Technician roles
 - 📚 **Currently studying:** CompTIA security+
