@@ -13,7 +13,7 @@ I build hands-on home labs to practice the work done in Help Desk, IT Support an
 ## 🛠️ Skills & Tools
 
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-4B7F3A?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
+[![Active Directory](https://img.shields.io/badge/Active%20Directory-4B7F3A?style=for-the-badge)](https://github.com/Javonmcin06/Windows-server-Active-directory-homelab)
 ![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)[(https://img.shields.io/badge/VMware-607078?style=for-the-badge).
